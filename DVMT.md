@@ -1,10 +1,20 @@
 # 为什么需要修改DVMT？
 修改DVMT可以让HDMI更好的工作。
 
+## 工具
+1. Universal BIOS Backup ToolKit 2.0.exe https://www.softpedia.com/get/System/Back-Up-and-Recovery/Universal-BIOS-Backup-ToolKit.shtml
+
+2. UEFITool https://github.com/LongSoft/UEFITool/releases
+
+3. Universal-IFR-Extractor https://github.com/LongSoft/Universal-IFR-Extractor/releases
+
+4. InsydeH2OUVE http://en.inspur.com/eportal/fileDir/en_active_download/biosbmc/Inspur%20TS860M5/TS860M5_BIOS_4.0.04_20190424.zip
+
+
 ## 1.提取BIOS
 
 1. DVMT Pre-Allocated变量偏移值查找
-利用UEFITool和IRFExtractor工具提取BIOS Setup菜单变量文档（XiaoxinPro bios IFR.txt），查找DVMT Pre-Allocated变量的信息，具体方法可参考https://www.misonsky.cn/115.html 
+利用UEFITool和IRFExtractor工具提取BIOS Setup菜单变量文档（XiaoxinPro bios IFR.txt），查找DVMT Pre-Allocated变量的信息，具体方法可参考https://www.bilibili.com/read/CV4646116 或 https://www.misonsky.cn/115.html 
 
 2. 提取有用的信息：
 ![Picture1](https://user-images.githubusercontent.com/7046884/78995118-43139100-7b74-11ea-8697-c74793670291.png)

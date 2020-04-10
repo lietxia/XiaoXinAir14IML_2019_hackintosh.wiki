@@ -8,7 +8,7 @@
 
 3. Universal-IFR-Extractor https://github.com/LongSoft/Universal-IFR-Extractor/releases
 
-4. InsydeH2OUVE http://en.inspur.com/eportal/fileDir/en_active_download/biosbmc/Inspur%20TS860M5/TS860M5_BIOS_4.0.04_20190424.zip
+4. InsydeH2OUVE  http://en.inspur.com/eportal/fileDir/en_active_download/biosbmc/Inspur%20TS860M5/TS860M5_BIOS_4.0.04_20190424.zip
 
 
 ## 1.提取BIOS
@@ -22,7 +22,7 @@
 DVMT Pre-Allocated, VarStoreInfo: 0x107, VarStore: 0x2
 DefaultId: 0x0, Value: 0x1
 ```
-其中，`VarStore:0x2` 指明了该变量所在的空间（表格），`VarStoreInfo:0x107` 指明了该变量在表格中的偏移地址(offset)，`DefaultId:0x0, Value:0x1` 指明了该变量的初始值，通过下表可知，0x1代表32M，我们需要的64M对应的值为0x2；
+其中，`VarStore:0x2` 指明了该变量所在的空间（表格），`VarStoreInfo:0x107` 指明了该变量在表格中的偏移地址(offset)，`DefaultId:0x0, Value:0x1` 指明了该变量的初始值，通过下表可知，`0x1`代表`32M`，我们需要的`64M`对应的值为`0x2`；
 
 3. 通过查找高级菜单（Advanced）所在的表单，找出该变量所在变量空间（0x2）的名称  
 ![Picture2](https://user-images.githubusercontent.com/7046884/78996100-77884c80-7b76-11ea-8354-18c64305262b.png)

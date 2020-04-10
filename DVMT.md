@@ -1,5 +1,5 @@
-# 小新Pro13修改DVMT Pre-Allocated数值的方法
-小新Pro13的BIOS无法打开高级菜单（Advanced），无法直接修改DVMT Pre-Allcated的数值，因此需要借助Insyde的官方工具对BIOS进行修改，以下会分别介绍GUI和命令行两种方法修改DVMT Pre-Allocated数值。
+# 为什么需要修改DVMT？
+修改DVMT可以让HDMI更好的工作。
 
 ## 1.提取BIOS
 

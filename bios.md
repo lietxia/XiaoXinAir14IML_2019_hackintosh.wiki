@@ -28,7 +28,7 @@
 #### Charge in battery mode 电池模式下提供USB充电
 关机使用电池时，接入右前方的USB口依然能充电。
 * Enabled 打开 
-* Disabled 关闭（推荐）
+* Disabled 关闭
 #### System performance mode 系统性能模式
 * quiet 安静
 * balance 平衡

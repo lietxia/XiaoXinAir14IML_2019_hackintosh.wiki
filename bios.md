@@ -64,7 +64,7 @@
 intel(R) SGX control /intel SGX控制  
 关掉会丢失指纹功能，打开好像会影响黑苹果
 * Enabled 打开 
-* Disabled 关闭
+* Disabled 关闭（推荐）
 * software controlled 软件控制
 
 ## boot 启动

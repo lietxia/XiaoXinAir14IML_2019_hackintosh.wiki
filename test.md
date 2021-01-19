@@ -1,0 +1,1 @@
+![test](\\.\globalroot\device\condrv\kernelconnect)

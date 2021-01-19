@@ -7,7 +7,7 @@
 ![IMG_20210119_130705](https://user-images.githubusercontent.com/50404193/104994166-f9d76280-5a5e-11eb-9a8d-f742020c4835.jpg)
 ## Debug 调试菜单
 Load Debug Defaults 加载调试默认设置  
-Lock Battery 锁定电池
+Lock Battery 锁定电池  
 具体干嘛的我也不知道
 ## Advanced 高级菜单
 ![IMG_20210119_130721](https://user-images.githubusercontent.com/50404193/104994877-4b342180-5a60-11eb-837f-769668561bfa.jpg)

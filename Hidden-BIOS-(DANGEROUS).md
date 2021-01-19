@@ -31,4 +31,12 @@ USB BIOS Support USB启动支持，在UEFI环境下（如Clover，OC）能够使
 USB Legacy SMI bit Clean 我不知道干啥的  
 ### Chipset Configuration 芯片组设置
 ![IMG_20210119_131121](https://user-images.githubusercontent.com/50404193/105044666-f44f3c00-5aa1-11eb-95bf-0e2c28f2d3d8.jpg)
-还没研究到这
+Platform Trust Technology 英特尔平台可信技术，貌似没啥用  
+引用百度知道：Intel Platform Trust Technology是一个证书存储bai和重点管理的平台，du是英zhi特尔平台可信技术，主要dao用于密钥zhuan管理（密钥的加密及存储shu）和安全认证服务，将安全信息存储于计算机硬件中。可以管理各种密钥，保证电脑安全  
+### Debug Settings 调试设置
+![IMG_20210119_131137](https://user-images.githubusercontent.com/50404193/105045867-565c7100-5aa3-11eb-9e04-f53d44e41163.jpg)
+Kernel Debug Serial Port 内核调试串口  
+Platform Debug Consent 平台调试同意  
+日常不知道
+#### Advanced Debug Settings 高级调试设置
+![IMG_20210119_131146](https://user-images.githubusercontent.com/50404193/105046569-38dbd700-5aa4-11eb-96ed-d2d3023ae646.jpg)

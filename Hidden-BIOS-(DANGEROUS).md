@@ -1,3 +1,5 @@
+##### Written by win1010525 on 01/19/2021
+##### Copyright (C) 2021 win1010525. All rights reserved.
 # 警告：请不要随意修改隐藏BIOS中的内容！！！这可能会导致你的电脑损坏。如果你的电脑因为修改隐藏BIOS后无法开机，请查找你附近的联想服务站送修。（亲测保内免费维修）
 ## 说在前面
 其实关于隐藏BIOS我知道的也不多，也不敢随便改，如有错误，还请大神们指出。
@@ -6,12 +8,27 @@
 ### 正确进入后的页面
 ![IMG_20210119_130705](https://user-images.githubusercontent.com/50404193/104994166-f9d76280-5a5e-11eb-9a8d-f742020c4835.jpg)
 ## Debug 调试菜单
-Load Debug Defaults 加载调试默认设置  
-Lock Battery 锁定电池  
-具体干嘛的我也不知道
+Load Debug Defaults 加载调试默认设
+如果真把BIOS搞坏了，敲这个按理说应该能清空隐藏BIOS设置  
+（有可能坏到连隐藏BIOS都进不来了）    
+Lock Battery 锁定电池，也就是联想官方客服所说的运输模式，原来就这啊  
+注：只有插电才能开启，开启后拔掉电源，再强制关机，就进入运输模式了  
 ## Advanced 高级菜单
 ![IMG_20210119_130721](https://user-images.githubusercontent.com/50404193/104994877-4b342180-5a60-11eb-837f-769668561bfa.jpg)
 隐藏bios大部分东西都在这里，联想官方也隐藏了不少选项（超频相关的还是提取bios吧，都隐藏了），最好不要修改。
 ### 我为了把选项拍全，BIOS设置并非默认设置！
 ### Boot Configuration 引导设置
-todo
+![IMG_20210119_131044](https://user-images.githubusercontent.com/50404193/105040145-7472a300-5a9c-11eb-9270-e52963bece95.jpg)
+Numlock 小键盘锁，这玩意对咱们内置键盘没用，开不开随便
+### Peripheral Configuration 外围设置
+![IMG_20210119_131055](https://user-images.githubusercontent.com/50404193/105042922-cf59c980-5a9f-11eb-90f1-8ef7ad235262.jpg)
+Serial Port A 串行口A 默认Disabled  
+Infrared Port 红外端口 默认Disabled  
+我也不知道这是干啥的
+### USB Configuration USB设置
+![IMG_20210119_131111](https://user-images.githubusercontent.com/50404193/105042259-ff549d00-5a9e-11eb-9bd5-b0af894c9d89.jpg)
+USB BIOS Support USB启动支持，在UEFI环境下（如Clover，OC）能够使用外接usb鼠标键盘和U盘启动  
+USB Legacy SMI bit Clean 我不知道干啥的  
+### Chipset Configuration 芯片组设置
+![IMG_20210119_131121](https://user-images.githubusercontent.com/50404193/105044666-f44f3c00-5aa1-11eb-95bf-0e2c28f2d3d8.jpg)
+还没研究到这

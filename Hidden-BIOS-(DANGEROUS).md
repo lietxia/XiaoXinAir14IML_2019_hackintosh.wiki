@@ -1,5 +1,5 @@
-##### Written by win1010525 on 01/19/2021
-##### Copyright (C) 2021 win1010525. All rights reserved.
+* Written by win1010525 on 01/19/2021
+* Copyright (C) 2021 win1010525. All rights reserved.
 # 警告：请不要随意修改隐藏BIOS中的内容！！！这可能会导致你的电脑损坏。如果你的电脑因为修改隐藏BIOS后无法开机，请查找你附近的联想服务站送修。（亲测保内免费维修）
 ## 说在前面
 其实关于隐藏BIOS我知道的也不多，也不敢随便改，如有错误，还请大神们指出。

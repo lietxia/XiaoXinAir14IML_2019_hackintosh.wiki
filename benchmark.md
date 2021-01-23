@@ -6,3 +6,8 @@
 Single-Core Score `1084`  
 Multi-Core Score `3622`  
 https://browser.geekbench.com/v5/cpu/6067187
+
+### DW1820A WIN10 WIFI SPEEDTEST
+DOWNLOAD 482.16 Mbps  
+UPLOAD 95.44 Mbps  
+https://www.speedtest.net/my-result/d/128b4ebf-8ff9-4edf-8c85-9fc5bcf5b17f

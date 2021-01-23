@@ -11,3 +11,8 @@ https://browser.geekbench.com/v5/cpu/6067187
 DOWNLOAD 482.16 Mbps  
 UPLOAD 95.44 Mbps  
 https://www.speedtest.net/my-result/d/128b4ebf-8ff9-4edf-8c85-9fc5bcf5b17f
+
+### DW1820A MACOS WIFI SPEEDTEST
+DOWNLOAD 364.99 Mbps  
+UPLOAD 92.39 Mbps  
+https://www.speedtest.net/my-result/d/273688639

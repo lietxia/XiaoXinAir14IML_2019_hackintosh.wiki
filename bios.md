@@ -23,8 +23,8 @@
 * Disabled：F1～F12是功能键（F1帮助，F2重命名/FN+F2减小音量，FN+F3增大音量）
 * Enabled：F1～F12是热键（F2减小音量，F3增大音量/FN+F1帮助，FN+F2重命名）
 #### Always On USB 总是启用USB的供电
-* Disabled：关机+充电状态=USB依然供电
-* Enabled：关机+充电状态=USB不供电
+* Disabled：关机+充电状态=USB不供电
+* Enabled：关机+充电状态=USB依然供电
 #### Charge in battery mode 电池模式下提供USB充电
 关机使用电池时，接入右前方的USB口依然能充电。
 * Enabled 打开 

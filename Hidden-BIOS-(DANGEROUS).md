@@ -40,4 +40,11 @@ Platform Debug Consent 平台调试同意，不知道干啥的
 #### Advanced Debug Settings 高级调试设置
 ![IMG_20210119_131146](https://user-images.githubusercontent.com/50404193/105046569-38dbd700-5aa4-11eb-96ed-d2d3023ae646.jpg)
 都不知道干啥的，还请大神指教
+### ACP| Table/Features Control ACPI表/功能控制
+![IMG_20210119_131159](https://user-images.githubusercontent.com/50404193/170427435-1c91f2ac-da83-4b50-8e69-3207dc7f6dc0.jpg)
+ACPI表相关
+#### ACPI Settings ACPI 设置
+![IMG_20210119_131202](https://user-images.githubusercontent.com/50404193/170427824-beaa1c22-7bf5-48da-8eea-3e441ccdd312.jpg)
+### CPU Configuration CPU 设置
+![IMG_20210119_131211](https://user-images.githubusercontent.com/50404193/170428072-b944d2d5-a65b-40f9-a6d1-10ecfd00b9a0.jpg)
 
